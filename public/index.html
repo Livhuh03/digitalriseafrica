@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Rise Africa | Web Development, Graphic Design & Mobile Apps</title>
+  <meta name="description" content="Digital Rise Africa is a premium digital services provider specialising in web development, graphic design, and mobile app development for South African businesses." />
+  <meta name="keywords" content="web development South Africa, graphic design Polokwane, mobile app development, digital agency, Digital Rise Africa" />
+  <meta name="author" content="Digital Rise Africa" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Digital Rise Africa | Premium Digital Services" />
+  <meta property="og:description" content="Grow your business digitally with South Africa's premier digital services agency." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="og-preview.png" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Digital Rise Africa" />
+  <meta name="twitter:description" content="Premium web development, graphic design & mobile app development in South Africa." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" id="navbar" aria-label="Main navigation">
+    <div class="container nav-container">
+      <a href="#home" class="nav-logo" aria-label="Digital Rise Africa home">
+        <span class="logo-icon" aria-hidden="true">&#9650;</span>
+        <span class="logo-text">Digital Rise <span class="logo-accent">Africa</span></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#pricing" class="nav-link">Pricing</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <a href="#contact" class="btn btn-primary btn-sm nav-cta">Get a Quote</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile overlay -->
+  <div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home" aria-labelledby="hero-heading">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-orb hero-orb--1"></div>
+      <div class="hero-orb hero-orb--2"></div>
+      <div class="hero-orb hero-orb--3"></div>
+      <div class="hero-grid"></div>
+    </div>
+
+    <div class="container hero-content">
+      <div class="hero-badge fade-in">
+        <span class="badge-dot" aria-hidden="true"></span>
+        South Africa's Premier Digital Agency
+      </div>
+
+      <h1 class="hero-title fade-in" id="hero-heading">
+        Grow Your Business<br />
+        <span class="text-gradient">Digitally</span>
+      </h1>
+
+      <p class="hero-subtitle fade-in">
+        We craft world-class digital experiences that transform African businesses. From stunning websites to powerful mobile apps — we make your brand rise above the rest.
+      </p>
+
+      <div class="hero-actions fade-in">
+        <a href="#services" class="btn btn-primary btn-lg">Explore Services</a>
+        <a href="#contact" class="btn btn-outline btn-lg">Get Free Consultation</a>
+      </div>
+
+      <div class="hero-stats fade-in" aria-label="Company statistics">
+        <div class="stat">
+          <span class="stat-number" data-target="150" aria-label="150 plus projects completed">0+</span>
+          <span class="stat-label">Projects Delivered</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat">
+          <span class="stat-number" data-target="98" aria-label="98 percent client satisfaction">0%</span>
+          <span class="stat-label">Client Satisfaction</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat">
+          <span class="stat-number" data-target="5" aria-label="5 years experience">0+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-indicator" aria-hidden="true">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES OVERVIEW (Home quick view) ===== -->
+  <section class="services-overview" aria-labelledby="services-overview-heading">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">What We Do</span>
+        <h2 id="services-overview-heading">Comprehensive Digital Solutions</h2>
+        <p>Everything your business needs to thrive in the digital landscape.</p>
+      </div>
+
+      <div class="overview-grid">
+        <article class="overview-card reveal" tabindex="0">
+          <div class="overview-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8m-4-4v4"/>
+            </svg>
+          </div>
+          <h3>Web Development</h3>
+          <p>High-performance websites and web applications built with modern technologies that drive real business results.</p>
+          <a href="#services" class="card-link">Learn more &rarr;</a>
+        </article>
+
+        <article class="overview-card reveal" tabindex="0">
+          <div class="overview-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/><path d="M12 2a15 15 0 0 1 4 10 15 15 0 0 1-4 10 15 15 0 0 1-4-10 15 15 0 0 1 4-10z"/>
+            </svg>
+          </div>
+          <h3>Graphic Design</h3>
+          <p>Compelling visual identities and brand assets that make your business unforgettable and stand out in the market.</p>
+          <a href="#services" class="card-link">Learn more &rarr;</a>
+        </article>
+
+        <article class="overview-card reveal" tabindex="0">
+          <div class="overview-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/>
+            </svg>
+          </div>
+          <h3>Mobile App Development</h3>
+          <p>Native and cross-platform mobile applications that engage your users and scale with your business growth.</p>
+          <a href="#services" class="card-link">Learn more &rarr;</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="about" id="about" aria-labelledby="about-heading">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual reveal">
+          <div class="about-visual__main">
+            <div class="about-visual__card about-visual__card--tl">
+              <span class="about-card-icon" aria-hidden="true">🌍</span>
+              <span>African Innovation</span>
+            </div>
+            <div class="about-visual__card about-visual__card--br">
+              <span class="about-card-icon" aria-hidden="true">🏆</span>
+              <span>Award-Winning Design</span>
+            </div>
+            <div class="about-visual__graphic" aria-hidden="true">
+              <div class="graphic-ring"></div>
+              <div class="graphic-ring graphic-ring--2"></div>
+              <div class="graphic-center">
+                <span>DR</span>
+                <small>Africa</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <span class="section-tag">About Us</span>
+          <h2 id="about-heading">We Are Digital Rise Africa</h2>
+          <p class="about-lead">Based in Polokwane, we are a passionate team of digital innovators committed to transforming South African businesses through cutting-edge technology and world-class design.</p>
+
+          <div class="about-mission">
+            <div class="mission-item">
+              <div class="mission-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div>
+                <h3>Our Mission</h3>
+                <p>To empower African businesses with digital tools that compete on a global scale, driving economic growth and innovation across the continent.</p>
+              </div>
+            </div>
+            <div class="mission-item">
+              <div class="mission-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+              </div>
+              <div>
+                <h3>Our Vision</h3>
+                <p>To become Africa's most trusted digital partner, where every business — regardless of size — has access to premium digital services.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-values">
+            <h3>Why Choose Digital Rise Africa?</h3>
+            <ul class="values-list" role="list">
+              <li>
+                <span class="value-check" aria-hidden="true">✓</span>
+                <strong>Local Understanding</strong> — We know the South African market inside out
+              </li>
+              <li>
+                <span class="value-check" aria-hidden="true">✓</span>
+                <strong>World-Class Quality</strong> — International standards at competitive prices
+              </li>
+              <li>
+                <span class="value-check" aria-hidden="true">✓</span>
+                <strong>End-to-End Service</strong> — From concept to launch and beyond
+              </li>
+              <li>
+                <span class="value-check" aria-hidden="true">✓</span>
+                <strong>Dedicated Support</strong> — We're with you every step of the way
+              </li>
+            </ul>
+          </div>
+
+          <a href="#contact" class="btn btn-primary">Start Your Journey</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES SECTION ===== -->
+  <section class="services" id="services" aria-labelledby="services-heading">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Our Services</span>
+        <h2 id="services-heading">Tailored Digital Solutions</h2>
+        <p>Comprehensive services designed to elevate your brand and accelerate business growth.</p>
+      </div>
+
+      <!-- Web Development -->
+      <div class="service-block reveal" id="service-web">
+        <div class="service-block__icon-wrap" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8m-4-4v4"/>
+            <path d="M7 8l2 2-2 2m4 0h2"/>
+          </svg>
+        </div>
+        <div class="service-block__content">
+          <div class="service-block__header">
+            <span class="service-number" aria-hidden="true">01</span>
+            <h3>Web Development</h3>
+          </div>
+          <p>We build fast, secure, and scalable websites that convert visitors into customers. From elegant brochure sites to complex e-commerce platforms, our development team delivers excellence.</p>
+          <div class="service-features">
+            <div class="feature-group">
+              <h4>What You Get</h4>
+              <ul role="list">
+                <li>Custom-designed, responsive websites</li>
+                <li>E-commerce & payment integrations</li>
+                <li>Content Management Systems (CMS)</li>
+                <li>Search Engine Optimisation (SEO)</li>
+                <li>Performance optimisation & speed</li>
+                <li>SSL security & hosting setup</li>
+              </ul>
+            </div>
+            <div class="feature-group">
+              <h4>Technologies</h4>
+              <div class="tech-tags" role="list" aria-label="Technologies used">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Next.js</span>
+                <span class="tech-tag">WordPress</span>
+                <span class="tech-tag">Shopify</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">TypeScript</span>
+              </div>
+            </div>
+          </div>
+          <a href="#pricing" class="btn btn-primary">View Pricing</a>
+        </div>
+      </div>
+
+      <!-- Graphic Design -->
+      <div class="service-block service-block--reverse reveal" id="service-design">
+        <div class="service-block__icon-wrap service-block__icon-wrap--green" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10c1.1 0 2-.9 2-2v-1.5c0-.55-.45-1-1-1h-1c-1.1 0-2-.9-2-2 0-.55.22-1.05.59-1.41L11 13.5c.39-.39.61-.91.61-1.45C11.61 10.37 10.27 9 8.61 9"/>
+            <circle cx="15" cy="7" r="1.5"/>
+            <circle cx="18" cy="11" r="1.5"/>
+          </svg>
+        </div>
+        <div class="service-block__content">
+          <div class="service-block__header">
+            <span class="service-number service-number--green" aria-hidden="true">02</span>
+            <h3>Graphic Design</h3>
+          </div>
+          <p>Your visual identity is your brand's first impression. We craft stunning logos, brand guidelines, and marketing materials that tell your story and leave a lasting impact on your audience.</p>
+          <div class="service-features">
+            <div class="feature-group">
+              <h4>What You Get</h4>
+              <ul role="list">
+                <li>Logo design & brand identity</li>
+                <li>Brand guidelines & style guides</li>
+                <li>Social media graphics & templates</li>
+                <li>Print & digital marketing materials</li>
+                <li>Packaging & product design</li>
+                <li>UI/UX design for digital products</li>
+              </ul>
+            </div>
+            <div class="feature-group">
+              <h4>Deliverables</h4>
+              <div class="tech-tags tech-tags--green" role="list" aria-label="Design deliverables">
+                <span class="tech-tag">SVG/PDF</span>
+                <span class="tech-tag">PNG/JPG</span>
+                <span class="tech-tag">Brand Kit</span>
+                <span class="tech-tag">Figma Files</span>
+                <span class="tech-tag">Print-Ready</span>
+                <span class="tech-tag">Social Kit</span>
+              </div>
+            </div>
+          </div>
+          <a href="#pricing" class="btn btn-green">View Pricing</a>
+        </div>
+      </div>
+
+      <!-- Mobile App Development -->
+      <div class="service-block reveal" id="service-app">
+        <div class="service-block__icon-wrap service-block__icon-wrap--purple" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="5" y="2" width="14" height="20" rx="2"/>
+            <path d="M12 18h.01"/>
+            <path d="M9 7h6m-6 3h4"/>
+          </svg>
+        </div>
+        <div class="service-block__content">
+          <div class="service-block__header">
+            <span class="service-number service-number--purple" aria-hidden="true">03</span>
+            <h3>Mobile App Development</h3>
+          </div>
+          <p>Mobile-first businesses win the future. We develop iOS and Android applications with exceptional user experiences, robust performance, and scalable architecture that grows with your ambitions.</p>
+          <div class="service-features">
+            <div class="feature-group">
+              <h4>What You Get</h4>
+              <ul role="list">
+                <li>iOS & Android native apps</li>
+                <li>Cross-platform development</li>
+                <li>API integration & backend services</li>
+                <li>Push notifications & real-time features</li>
+                <li>App Store submission & deployment</li>
+                <li>Ongoing maintenance & updates</li>
+              </ul>
+            </div>
+            <div class="feature-group">
+              <h4>Technologies</h4>
+              <div class="tech-tags tech-tags--purple" role="list" aria-label="Mobile technologies">
+                <span class="tech-tag">React Native</span>
+                <span class="tech-tag">Flutter</span>
+                <span class="tech-tag">Swift</span>
+                <span class="tech-tag">Kotlin</span>
+                <span class="tech-tag">Firebase</span>
+                <span class="tech-tag">AWS</span>
+              </div>
+            </div>
+          </div>
+          <a href="#pricing" class="btn btn-purple">View Pricing</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING SECTION ===== -->
+  <section class="pricing" id="pricing" aria-labelledby="pricing-heading">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Pricing</span>
+        <h2 id="pricing-heading">Transparent, Competitive Pricing</h2>
+        <p>Investment ranges that deliver exceptional value. All prices in South African Rand (ZAR).</p>
+      </div>
+
+      <!-- Pricing Tabs -->
+      <div class="pricing-tabs" role="tablist" aria-label="Service pricing categories">
+        <button class="pricing-tab active" role="tab" aria-selected="true" aria-controls="pricing-web" id="tab-web" data-tab="web">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="2" y="3" width="20" height="14" rx="2"/>
+          </svg>
+          Web Development
+        </button>
+        <button class="pricing-tab" role="tab" aria-selected="false" aria-controls="pricing-design" id="tab-design" data-tab="design">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/>
+          </svg>
+          Graphic Design
+        </button>
+        <button class="pricing-tab" role="tab" aria-selected="false" aria-controls="pricing-app" id="tab-app" data-tab="app">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="5" y="2" width="14" height="20" rx="2"/>
+          </svg>
+          Mobile Apps
+        </button>
+      </div>
+
+      <!-- Web Development Pricing -->
+      <div class="pricing-panel active" id="pricing-web" role="tabpanel" aria-labelledby="tab-web">
+        <div class="pricing-grid">
+          <article class="pricing-card reveal">
+            <div class="pricing-card__header">
+              <span class="pricing-tier">Starter</span>
+              <div class="pricing-price">
+                <span class="price-currency">R</span>
+                <span class="price-range">5,000 – 15,000</span>
+              </div>
+              <div class="price-usd">≈ $280 – $830 USD</div>
+              <p class="price-description">Perfect for small businesses and personal brands establishing their online presence.</p>
+            </div>
+            <ul class="pricing-features" role="list">
+              <li><span class="check" aria-hidden="true">✓</span> Up to 5 pages</li>
+              <li><span class="check" aria-hidden="true">✓</span> Mobile-responsive design</li>
+              <li><span class="check" aria-hidden="true">✓</span> Basic SEO setup</li>
+              <li><span class="check" aria-hidden="true">✓</span> Contact form integration</li>
+              <li><span class="check" aria-hidden="true">✓</span> Google Analytics setup</li>
+              <li><span class="check" aria-hidden="true">✓</span> 30-day support</li>
+              <li class="unavailable"><span aria-hidden="true">✕</span> CMS integration</li>
+              <li class="unavailable"><span aria-hidden="true">✕</span> E-commerce features</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-full">Get Started</a>
+          </article>
+
+          <article class="pricing-card pricing-card--featured reveal">
+            <div class="pricing-card__badge">Most Popular</div>
+            <div class="pricing-card__header">
+              <span class="pricing-tier">Business</span>
+              <div class="pricing-price">
+                <span class="price-currency">R</span>
+                <span class="price-range">15,000 – 50,000</span>
+              </div>
+              <div class="price-usd">≈ $830 – $2,800 USD</div>
+              <p class="price-description">Ideal for growing businesses needing a robust, full-featured online platform.</p>
+            </div>
+            <ul class="pricing-features" role="list">
+              <li><span class="check" aria-hidden="true">✓</span> 10+ custom pages</li>
+              <li><span class="check" aria-hidden="true">✓</span> CMS integration (WordPress/Strapi)</li>
+              <li><span class="check" aria-hidden="true">✓</span> Advanced SEO & sitemap</li>
+              <li><span class="check" aria-hidden="true">✓</span> E-commerce ready</li>
+              <li><span class="check" aria-hidden="true">✓</span> Payment gateway integration</li>
+              <li><span class="check" aria-hidden="true">✓</span> Blog/News module</li>
+              <li><span class="check" aria-hidden="true">✓</span> 90-day priority support</li>
+              <li><span class="check" aria-hidden="true">✓</span> Performance optimisation</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary btn-full">Get Started</a>
+          </article>
+
+          <article class="pricing-card reveal">
+            <div class="pricing-card__header">
+              <span class="pricing-tier">Enterprise</span>
+              <div class="pricing-price">
+                <span class="price-currency">R</span>
+                <span class="price-range">50,000 – 150,000+</span>
+              </div>
+              <div class="price-usd">≈ $2,800 – $8,300+ USD</div>
+              <p class="price-description">Custom-built solutions for enterprises with complex requirements and ambitious goals.</p>
+            </div>
+            <ul class="pricing-features" role="list">
+              <li><span class="check" aria-hidden="true">✓</span> Fully custom architecture</li>
+              <li><span class="check" aria-hidden="true">✓</span> Third-party API integrations</li>
+              <li><span class="check" aria-hidden="true">✓</span> Advanced functionality</li>
+              <li><span class="check" aria-hidden="true">✓</span> Custom dashboards & portals</li>
+              <li><span class="check" aria-hidden="true">✓</span> Multi-language support</li>
+              <li><span class="check" aria-hidden="true">✓</span> Cloud deployment & DevOps</li>
+              <li><span class="check" aria-hidden="true">✓</span> 12-month ongoing support</li>
+              <li><span class="check" aria-hidden="true">✓</span> Dedicated project manager</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-full">Contact Us</a>
+          </article>
+        </div>
+      </div>
+
+      <!-- Graphic Design Pricing -->
+      <div class="pricing-panel" id="pricing-design" role="tabpanel" aria-labelledby="tab-design" hidden>
+        <div class="pricing-grid">
+          <article class="pricing-card reveal">
+            <div class="pricing-card__header">
+              <span class="pricing-tier pricing-tier--green">Logo Design</span>
+              <div class="pricing-price">
+                <span class="price-currency">R</span>
+                <span class="price-range">500 – 5,000</span>
+              </div>
+              <div class="price-usd">≈ $28 – $280 USD</div>
+              <p class="price-description">A professional logo that captures your brand essence and makes a strong first impression.</p>
+            </div>
+            <ul class="pricing-features" role="list">
+              <li><span class="check check--green" aria-hidden="true">✓</span> 3–5 unique concepts</li>
+              <li><span class="check check--green" aria-hidden="true">✓</span> Unlimited revisions</li>
+              <li><span class="check check--green" aria-hidden="true">✓</span> All file formats (SVG, PNG, PDF)</li>
+              <li><span class="check check--green" aria-hidden="true">✓</span> Black & white variants</li>
+              <li><span class="check check--green" aria-hidden="true">✓</span> Full copyright ownership</li>
+              <li class="unavailable"><span aria-hidden="true">✕</span> Brand guidelines</li>
+              <li class="unavailable"><span aria-hidden="true">✕</span> Colour palette</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-full">Get Started</a>
+          </article>
+
+          <article class="pricing-card pricing-card--featured pricing-card--green reveal">
+            <div class="pricing-card__badge pricing-card__badge--green">Best Value</div>
+            <div class="pricing-card__header">
+              <span class="pricing-tier pricing-tier--green">Branding Package</span>
+              <div class="pricing-price">
+                <span class="price-currency">R</span>
+                <span class="price-range">2,000 – 15,000</span>
+              </div>
+              <div class="price-usd">≈ $110 – $830 USD</div>
+              <p class="price-description">Complete brand identity package to establish a cohesive and memorable brand presence.</p>
+            </div>
+            <ul class="pricing-features" role="list">
+              <li><span class="check check--green" aria-hidden="true">✓</span> Full logo suite</li>
+              <li><span class="check check--green" aria-hidden="true">✓</span> Brand colour palette</li>
+              <li><span class="check check--green" aria-hidden="true">✓</span> Typography system</li>
+              <li><span class="check check--green" aria-hidden="true">✓</span> Brand guidelines document</li>
+              <li><span class="check check--green" aria-hidden="true">✓</span> Business card design</li>
+              <li><span class="check check--green" aria-hidden="true">✓</span> Letterhead & invoice template</li>
+              <li><span class="check check--green" aria-hidden="true">✓</span> Email signature design</li>
+            </ul>
+            <a href="#contact" class="btn btn-green btn-full">Get Started</a>
+          </article>
+
+          <article class="pricing-card reveal">
+            <div class="pricing-card__header">
+              <span class="pricing-tier pricing-tier--green">Social Media Pack</span>
+              <div class="pricing-price">
+                <span class="price-currency">R</span>
+                <span class="price-range">500 – 3,000</span>
+              </div>
+              <div class="price-usd">≈ $28 – $167 USD</div>
+              <p class="price-description">Professionally designed social media assets to maintain a consistent online presence.</p>
+            </div>
+            <ul class="pricing-features" role="list">
+              <li><span class="check check--green" aria-hidden="true">✓</span> Post templates (10–20 designs)</li>
+              <li><span class="check check--green" aria-hidden="true">✓</span> Story templates</li>
+              <li><span class="check check--green" aria-hidden="true">✓</span> Profile & cover images</li>
+              <li><span class="check check--green" aria-hidden="true">✓</span> Highlight covers (Instagram)</li>
+              <li><span class="check check--green" aria-hidden="true">✓</span> Editable Canva templates</li>
+              <li><span class="check check--green" aria-hidden="true">✓</span> All platforms supported</li>
+              <li class="unavailable"><span aria-hidden="true">✕</span> Content strategy</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-full">Get Started</a>
+          </article>
+        </div>
+      </div>
+
+      <!-- Mobile App Pricing -->
+      <div class="pricing-panel" id="pricing-app" role="tabpanel" aria-labelledby="tab-app" hidden>
+        <div class="pricing-grid">
+          <article class="pricing-card reveal">
+            <div class="pricing-card__header">
+              <span class="pricing-tier pricing-tier--purple">Basic App</span>
+              <div class="pricing-price">
+                <span class="price-currency">R</span>
+                <span class="price-range">50,000 – 150,000</span>
+              </div>
+              <div class="price-usd">≈ $2,800 – $8,300 USD</div>
+              <p class="price-description">A focused, single-platform app with core functionality to get your product to market fast.</p>
+            </div>
+            <ul class="pricing-features" role="list">
+              <li><span class="check check--purple" aria-hidden="true">✓</span> Single platform (iOS or Android)</li>
+              <li><span class="check check--purple" aria-hidden="true">✓</span> Up to 8 core screens</li>
+              <li><span class="check check--purple" aria-hidden="true">✓</span> User authentication</li>
+              <li><span class="check check--purple" aria-hidden="true">✓</span> Basic UI/UX design</li>
+              <li><span class="check check--purple" aria-hidden="true">✓</span> App Store submission</li>
+              <li><span class="check check--purple" aria-hidden="true">✓</span> 60-day post-launch support</li>
+              <li class="unavailable"><span aria-hidden="true">✕</span> API integrations</li>
+              <li class="unavailable"><span aria-hidden="true">✕</span> Push notifications</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-full">Get Started</a>
+          </article>
+
+          <article class="pricing-card pricing-card--featured pricing-card--purple reveal">
+            <div class="pricing-card__badge pricing-card__badge--purple">Most Popular</div>
+            <div class="pricing-card__header">
+              <span class="pricing-tier pricing-tier--purple">Medium Complexity</span>
+              <div class="pricing-price">
+                <span class="price-currency">R</span>
+                <span class="price-range">150,000 – 500,000</span>
+              </div>
+              <div class="price-usd">≈ $8,300 – $27,800 USD</div>
+              <p class="price-description">Feature-rich cross-platform apps with advanced functionality and seamless integrations.</p>
+            </div>
+            <ul class="pricing-features" role="list">
+              <li><span class="check check--purple" aria-hidden="true">✓</span> iOS & Android (cross-platform)</li>
+              <li><span class="check check--purple" aria-hidden="true">✓</span> Advanced UI/UX design</li>
+              <li><span class="check check--purple" aria-hidden="true">✓</span> API & third-party integrations</li>
+              <li><span class="check check--purple" aria-hidden="true">✓</span> Push notifications</li>
+              <li><span class="check check--purple" aria-hidden="true">✓</span> In-app payments</li>
+              <li><span class="check check--purple" aria-hidden="true">✓</span> Analytics dashboard</li>
+              <li><span class="check check--purple" aria-hidden="true">✓</span> 6-month priority support</li>
+              <li><span class="check check--purple" aria-hidden="true">✓</span> Admin panel included</li>
+            </ul>
+            <a href="#contact" class="btn btn-purple btn-full">Get Started</a>
+          </article>
+
+          <article class="pricing-card reveal">
+            <div class="pricing-card__header">
+              <span class="pricing-tier pricing-tier--purple">Enterprise App</span>
+              <div class="pricing-price">
+                <span class="price-currency">R</span>
+                <span class="price-range">500,000+</span>
+              </div>
+              <div class="price-usd">≈ $27,800+ USD</div>
+              <p class="price-description">Complex enterprise-grade applications built for scale, security, and performance.</p>
+            </div>
+            <ul class="pricing-features" role="list">
+              <li><span class="check check--purple" aria-hidden="true">✓</span> Complex architecture design</li>
+              <li><span class="check check--purple" aria-hidden="true">✓</span> Custom backend development</li>
+              <li><span class="check check--purple" aria-hidden="true">✓</span> Real-time features & WebSockets</li>
+              <li><span class="check check--purple" aria-hidden="true">✓</span> Advanced security & compliance</li>
+              <li><span class="check check--purple" aria-hidden="true">✓</span> Scalable cloud infrastructure</li>
+              <li><span class="check check--purple" aria-hidden="true">✓</span> Multi-tenant support</span></li>
+              <li><span class="check check--purple" aria-hidden="true">✓</span> 12-month dedicated support</li>
+              <li><span class="check check--purple" aria-hidden="true">✓</span> Dedicated project team</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-full">Contact Us</a>
+          </article>
+        </div>
+      </div>
+
+      <div class="pricing-note reveal" role="note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M12 8v4m0 4h.01"/>
+        </svg>
+        <p>All prices are indicative ranges. Final pricing depends on specific requirements, complexity, and timeline. <a href="#contact">Contact us</a> for a detailed, custom quote tailored to your project.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="contact" id="contact" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Contact Us</span>
+        <h2 id="contact-heading">Let's Build Something Great Together</h2>
+        <p>Ready to take your business to the next level? We'd love to hear from you.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Info -->
+        <div class="contact-info reveal">
+          <h3>Get in Touch</h3>
+          <p>Whether you have a project in mind or just want to explore the possibilities, our team is here to guide you through every step.</p>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+              </div>
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:rmandisa11@gmail.com">rmandisa11@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.64 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l.81-.81a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 17z"/>
+                </svg>
+              </div>
+              <div>
+                <strong>Phone</strong>
+                <a href="tel:0799198802">079 919 8802</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </div>
+              <div>
+                <strong>Location</strong>
+                <span>Polokwane Central, Limpopo, South Africa</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-hours">
+            <h4>Business Hours</h4>
+            <p>Monday – Friday: 08:00 – 17:00</p>
+            <p>Saturday: 09:00 – 13:00</p>
+            <p>Sunday: Closed</p>
+          </div>
+
+          <!-- Map placeholder -->
+          <div class="map-placeholder" role="img" aria-label="Location: Polokwane Central, South Africa">
+            <div class="map-inner">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <p>Polokwane Central</p>
+              <span>Limpopo, South Africa</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form" id="contactForm" novalidate aria-label="Contact form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name <span class="required" aria-label="required">*</span></label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="John Smith"
+                  required
+                  aria-required="true"
+                  autocomplete="name"
+                />
+                <span class="form-error" id="name-error" role="alert" aria-live="polite"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address <span class="required" aria-label="required">*</span></label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="john@example.com"
+                  required
+                  aria-required="true"
+                  autocomplete="email"
+                />
+                <span class="form-error" id="email-error" role="alert" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  placeholder="079 123 4567"
+                  autocomplete="tel"
+                />
+              </div>
+              <div class="form-group">
+                <label for="service">Service Interest <span class="required" aria-label="required">*</span></label>
+                <select id="service" name="service" required aria-required="true">
+                  <option value="" disabled selected>Select a service…</option>
+                  <option value="web">Web Development</option>
+                  <option value="design">Graphic Design</option>
+                  <option value="app">Mobile App Development</option>
+                  <option value="branding">Branding Package</option>
+                  <option value="other">Other / Consultation</option>
+                </select>
+                <span class="form-error" id="service-error" role="alert" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="budget">Budget Range</label>
+              <select id="budget" name="budget">
+                <option value="" disabled selected>Estimated budget…</option>
+                <option value="under5k">Under R5,000</option>
+                <option value="5k-15k">R5,000 – R15,000</option>
+                <option value="15k-50k">R15,000 – R50,000</option>
+                <option value="50k-150k">R50,000 – R150,000</option>
+                <option value="150k+">R150,000+</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Your Message <span class="required" aria-label="required">*</span></label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Tell us about your project, goals, and timeline…"
+                required
+                aria-required="true"
+              ></textarea>
+              <span class="form-error" id="message-error" role="alert" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full btn-lg" id="submitBtn">
+              <span class="btn-text">Send Message</span>
+              <span class="btn-loading" aria-hidden="true" hidden>Sending…</span>
+            </button>
+
+            <div class="form-success" id="formSuccess" role="status" aria-live="polite" hidden>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+              <p>Thank you! We'll be in touch within 24 hours.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-main">
+      <div class="container footer-grid">
+        <!-- Brand -->
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo footer-logo" aria-label="Digital Rise Africa home">
+            <span class="logo-icon" aria-hidden="true">&#9650;</span>
+            <span class="logo-text">Digital Rise <span class="logo-accent">Africa</span></span>
+          </a>
+          <p>Empowering African businesses to rise digitally. Premium web development, design, and mobile app solutions from Polokwane.</p>
+          <div class="social-links" aria-label="Social media links">
+            <a href="#" class="social-link" aria-label="Follow us on Facebook" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Follow us on LinkedIn" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2zm2-3a2 2 0 1 1 0-4 2 2 0 0 1 0 4z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Follow us on Instagram" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Follow us on Twitter / X" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <h4>Quick Links</h4>
+          <ul role="list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Services Links -->
+        <nav class="footer-nav" aria-label="Services navigation">
+          <h4>Services</h4>
+          <ul role="list">
+            <li><a href="#service-web">Web Development</a></li>
+            <li><a href="#service-design">Graphic Design</a></li>
+            <li><a href="#service-app">Mobile App Dev</a></li>
+            <li><a href="#pricing">View Pricing</a></li>
+          </ul>
+        </nav>
+
+        <!-- Contact Info -->
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <ul role="list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+              </svg>
+              <a href="mailto:rmandisa11@gmail.com">rmandisa11@gmail.com</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.64 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l.81-.81a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 17z"/>
+              </svg>
+              <a href="tel:0799198802">079 919 8802</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+              </svg>
+              <span>Polokwane Central, Limpopo</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; <span id="currentYear"></span> Digital Rise Africa. All rights reserved.</p>
+        <p>Crafted with passion in South Africa 🇿🇦</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+      <path d="M18 15l-6-6-6 6"/>
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
